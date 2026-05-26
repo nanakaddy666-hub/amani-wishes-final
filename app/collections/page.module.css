@@ -241,3 +241,58 @@
     grid-template-columns: 1fr;
   }
 }
+@media (max-width: 768px) {
+  .heroStrip {
+    height: auto;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .heroBanner {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+  }
+
+  .catTabsImages {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .catImageCard {
+    width: 100%;
+    height: 180px;
+  }
+
+  .catImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .sectionHead {
+    padding: 1.5rem 1rem 1rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .productGrid {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    gap: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .catImageCard {
+    height: 150px;
+  }
+
+  .productGrid {
+    padding: 0.8rem;
+  }
+}

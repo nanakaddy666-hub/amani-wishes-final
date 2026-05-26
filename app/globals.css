@@ -1535,3 +1535,117 @@ body {
   object-fit: cover;
   object-position: top center;
 }
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  main {
+    overflow-x: hidden;
+  }
+
+  section {
+    max-width: 100%;
+  }
+
+  img {
+    max-width: 100%;
+    object-fit: cover;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 9vw, 3.2rem) !important;
+    line-height: 1.05 !important;
+  }
+
+  h2 {
+    font-size: clamp(1.6rem, 7vw, 2.4rem) !important;
+  }
+
+  p {
+    font-size: 0.95rem;
+  }
+}
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.home-page {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+@media (max-width: 768px) {
+  .home-header {
+    height: auto;
+    padding: 0.8rem 1rem;
+  }
+
+  .nav-links-wrap {
+    display: none;
+  }
+
+  .home-strip {
+    margin-top: 56px !important;
+  }
+
+  .hero-section {
+    height: 68vh !important;
+    min-height: 420px;
+    max-height: 560px;
+    overflow: hidden;
+  }
+
+  .hero-bg-img {
+    object-fit: cover !important;
+    object-position: center top !important;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr !important;
+    padding: 0 1rem;
+    gap: 1.2rem;
+  }
+
+  .cat-card-img {
+    height: 230px !important;
+  }
+
+  .collections-section {
+    padding: 2rem 0 !important;
+  }
+
+  .about-wrap {
+    grid-template-columns: 1fr !important;
+    padding: 0 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    height: 58vh !important;
+    min-height: 360px;
+  }
+
+  .cat-card-img {
+    height: 190px !important;
+  }
+
+  .home-brand {
+    font-size: 1.1rem !important;
+  }
+
+  .nav-btn {
+    padding: 0.55rem 0.8rem !important;
+    font-size: 0.65rem !important;
+  }
+}
