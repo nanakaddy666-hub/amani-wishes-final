@@ -1674,3 +1674,18 @@ body {
     min-height: unset !important;
   }
 }
+.hero-section {
+  width: 100%;
+  height: auto !important;
+  min-height: unset !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-bg-img {
+  width: 100%;
+  height: auto !important;
+  display: block;
+  object-fit: contain !important;
+  object-position: center center !important;
+}

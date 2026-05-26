@@ -53,16 +53,13 @@ export default function Home() {
         </div>
       </div>
 
-      <section id="home" className="hero-section">
-        <Image
-          src="/hero.png"
-          alt="Amani Wishes"
-          fill
-          className="hero-bg-img"
-          priority
-          style={{ objectFit: "cover", objectPosition: "top center" }}
-        />
-      </section>
+     <section id="home" className="hero-section">
+  <img
+    src="/hero.png"
+    alt="Amani Wishes"
+    className="hero-bg-img"
+  />
+</section>
 
       
 
