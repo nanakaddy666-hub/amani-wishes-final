@@ -1649,3 +1649,28 @@ body {
     font-size: 0.65rem !important;
   }
 }
+@media (max-width: 768px) {
+  .hero-section {
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: unset !important;
+    max-height: unset !important;
+    aspect-ratio: 16 / 9 !important;
+    overflow: hidden !important;
+  }
+
+  .hero-bg-img {
+    object-fit: contain !important;
+    object-position: center center !important;
+    background: #008080 !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    aspect-ratio: 16 / 9 !important;
+    height: auto !important;
+    min-height: unset !important;
+  }
+}
